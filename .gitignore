@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+database/
+qr_codes/
+exports/
+backups/
+*.db
+*.db-wal
+*.db-shm
+.idea/
+.vscode/
